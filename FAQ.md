@@ -9,3 +9,11 @@
 3. 转发的地址如何区分？
 
 答：现阶段Fizz支持两种转发模式，请求路径转发|转发到指定后端服务，如果是请求路径转发，即通过服务名+路径转发，一般转发到服务编排的接口，或者在注册中心（Eureka）已经注册的服务。而转发到指定后端服务有两种转发情况，如果配置了 http://{ip|dns}:{port}/path_to_api 即为http协议转发，而如果使用 http://{my-service}/{api_path2} ，即为注册中心转发，一般用于暴露API地址与内部地址不一致的情况。
+
+4. 执行管理后台SQL脚本时报错：`ERROR 1071 (52000): Specified key was too long; max key length is 767 bytes`,怎么解决？
+
+答：原因是由于MySQL数据库中InnoDB表的索引长度限制，通过设置MySQL数据库参数`innodb_large_prefix=ON`，重新执行脚本即可。
+
+5. 管理后台服务端启动报错：`FlowableException: couldn't create db schema: alter table ACT_RU_VARIABLE`，怎么解决？
+
+答：原因是Flowable使用全大写表名操作MySQL数据库，当MySQL数据库区分了大小写时无法读取到脚本创建的表，通过设置MySQL数据库参数`lower_case_table_names=1`，重启服务即可。
