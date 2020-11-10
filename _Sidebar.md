@@ -21,6 +21,8 @@
     * [审核日志](https://github.com/wehotel/fizz-gateway-community/wiki/%E5%AE%A1%E6%A0%B8%E6%97%A5%E5%BF%97)
     * [角色管理](https://github.com/wehotel/fizz-gateway-community/wiki/%E8%A7%92%E8%89%B2%E7%AE%A1%E7%90%86)
     * [用户管理](https://github.com/wehotel/fizz-gateway-community/wiki/%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86)
+* [商业授权](https://github.com/wehotel/fizz-gateway-community/wiki/%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83)
+
 
 
 
