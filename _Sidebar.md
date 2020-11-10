@@ -3,8 +3,8 @@
 * [路由转发](https://github.com/wehotel/fizz-gateway-community/wiki/%E8%B7%AF%E7%94%B1%E8%BD%AC%E5%8F%91)
 * [服务编排](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%9C%8D%E5%8A%A1%E7%BC%96%E6%8E%92%E4%BB%8B%E7%BB%8D)
 
-1.[步骤总览](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%AD%A5%E9%AA%A4%E6%80%BB%E8%A7%88)
-2.[服务编排配置](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%9C%8D%E5%8A%A1%E7%BC%96%E6%8E%92%E9%85%8D%E7%BD%AE)  
+** [步骤总览](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%AD%A5%E9%AA%A4%E6%80%BB%E8%A7%88)
+** [服务编排配置](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%9C%8D%E5%8A%A1%E7%BC%96%E6%8E%92%E9%85%8D%E7%BD%AE)  
 
 * [插件机制](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%8F%92%E4%BB%B6%E6%9C%BA%E5%88%B6)
 * [基准测试](https://github.com/wehotel/fizz-gateway-community/wiki/%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)
