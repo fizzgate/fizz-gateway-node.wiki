@@ -4,7 +4,7 @@ A Managerment API Gateway in Java . Fizz Gateway 是一个基于 Java开发的�
 
 ## Fizz的设计
 
-![](/fizz_design.png)
+![](https://fizzgate.com/fizz_design.png)
 
 ## 产品特性
 
