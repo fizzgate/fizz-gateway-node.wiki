@@ -19,7 +19,9 @@
 答：原因是Flowable使用全大写表名操作MySQL数据库，当MySQL数据库区分了大小写时无法读取到脚本创建的表，通过设置MySQL数据库参数`lower_case_table_names=1`，重启服务即可。
 
 6. 调用网关接口响应`{"msgCode":403,"message":"xxxxxx-x no api config"}`，怎么解决？
+
 答：原因是网关找不到对应的路由规则，通过管理后台路由管理功能为访问的服务设置路由规则，保存后重新访问接口即可。
 
 7. 编写的JS调用一直报错，怎么解决？
+
 答：检查一下是否已经将源码里面的JS目录放置fizz-gateway-community.jar包的同级目录下面。
