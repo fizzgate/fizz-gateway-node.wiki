@@ -1,6 +1,7 @@
 * [Home](https://github.com/wehotel/fizz-gateway-community/wiki)
 * [安装部署](https://github.com/wehotel/fizz-gateway-community/wiki/%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2)
 * [FAQ](https://github.com/wehotel/fizz-gateway-community/wiki/FAQ)
+* [Roadmap](https://github.com/wehotel/fizz-gateway-community/wiki/Roadmap)
 * [路由转发](https://github.com/wehotel/fizz-gateway-community/wiki/%E8%B7%AF%E7%94%B1%E8%BD%AC%E5%8F%91)
 * [服务编排](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%9C%8D%E5%8A%A1%E7%BC%96%E6%8E%92%E4%BB%8B%E7%BB%8D)
     * [步骤总览](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%AD%A5%E9%AA%A4%E6%80%BB%E8%A7%88)
