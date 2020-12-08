@@ -49,3 +49,25 @@ IP白名单：IP段支持 1.2.3.100-120 和 1.2.3.*两种格式，仅最后一�
 ![manager_app_id_delete_2](https://fizzgate.com/manager_app_id_delete_2.png)
 
 点击 确定 按钮后删除appID，如果appID存在关联的路由配置时，对应关联的路由配置也会一起删除。
+
+## appID使用说明
+
+当appid启用了签名时，调用方在调用接口时需传以下请求头
+
+- fizz-appid appid请求头
+- fizz-sign 签名请求头，传根据密钥生成的签名值
+- fizz-ts 时间戳请求头,传当前时间戳
+
+认证方式：
+
+- MD5签名是内置的认证方式，签名生成方式：MD5(appid+_+时间戳+_+密钥) 
+- 自定义认证插件需开发认证插件，可定制签名和验签方法
+
+
+样例：
+
+```
+fizz-appid: 10001
+fizz-sign: e4502ba3a71448bbbcecef22b305d2ba
+fizz-ts: 1605255335977
+```
