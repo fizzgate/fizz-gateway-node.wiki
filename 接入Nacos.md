@@ -101,8 +101,6 @@ Fizz网关包含`fizz-manager-professional`、`fizz-gateway`两个服务，通�
 `naco-demo`提供了一个测试接口，接口实现如下：
 
 ```
-	package com.bestwehotel.fizz.demo.controller;
-
 	import org.springframework.web.bind.annotation.GetMapping;
 	import org.springframework.web.bind.annotation.RequestParam;
 	import org.springframework.web.bind.annotation.RestController;
