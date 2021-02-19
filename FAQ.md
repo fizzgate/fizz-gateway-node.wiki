@@ -25,3 +25,7 @@
 7. 编写的JS调用一直报错，怎么解决？
 
 答：检查一下是否已经将源码里面的JS目录放置fizz-gateway-community.jar包的同级目录下面。
+
+8. 后端配置都正常，请求响应出现404？
+
+答：出现请求响应{"msg":"系统未知异常[HttpStatus]:400","code":400,"data":"",success:false}。您的请求发送到fizz-manager服务，该服务是后台管理界面的服务，Fizz的专业版本是需要和社区版fizz-gateway配合使用的，请确认是否请求正常发送到fizz-gateway服务。
