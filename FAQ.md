@@ -38,3 +38,13 @@
 
 答：确认fizz-gateway的application.yml  文件中有need-auth: true 的配置。
 
+11. 配置了具体路由，查看日志发现请求的地址缺少了[SERVER_NAME]导致请求出现"response 404 NOT FOUND？
+
+答：请求日志正常为：2021-02-19 18:29:46.953 [fizz-el-nio-3] INFO we.filter.FizzLogFilter - 5dcc5b98-20 41de6627-47 GET http://127.0.0.1:8600/admin/cache/gatewayGroups
+response 200 OK in 2
+2021-02-19 18:29:46.955 [wc-proxy-el-nio-1] INFO reactor.Mono.PeekTerminal.7 -  | onNext(org.springframework.web.reactive.function.client.DefaultClientResponse@40bc5051)
+2021-02-19 18:29:46.956 [wc-proxy-el-nio-1] DEBUG we.filter.RouteFilter -  ef9b8d3a-46 response 200 OK
+2021-02-19 18:29:46.958 [wc-proxy-el-nio-1] INFO reactor.Mono.PeekTerminal.7 -  | onComplete()
+2021-02-19 18:29:46.960 [fizz-el-nio-2] INFO we.filter.FizzLogFilter - ef9b8d3a-46 ef9b8d3a-46 GET http://127.0.0.1:8600/proxy/service1/hello1
+response 200 OK in 19
+如果发现http://127.0.0.1:8600/admin/cache/gatewayGroups为404，则需要带上[SERVER_NAME]，如http://127.0.0.1:8600/[SERVER_NAME]/admin/cache/gatewayGroups。那那么配置的转发路径需要填写为：/[SERVER_NAME]/admin/cache/gatewayGroups。路由结果：/service1/hello1 转发至：/[SERVER_NAME]/[SERVER_NAME]/admin/cache/gatewayGroups。建议配置后端服务的context-path。
