@@ -33,3 +33,8 @@
 9. 点击网关日志菜单，发现网关日志记录为空？
 
 答：问题同8。
+
+10. 配置了具体路由，但是没有生效？
+
+答：确认fizz-gateway的application.yml  文件中有need-auth: true 的配置。
+
