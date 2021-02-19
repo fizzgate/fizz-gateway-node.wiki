@@ -48,3 +48,7 @@ response 200 OK in 2
 2021-02-19 18:29:46.960 [fizz-el-nio-2] INFO we.filter.FizzLogFilter - ef9b8d3a-46 ef9b8d3a-46 GET http://127.0.0.1:8600/proxy/service1/hello1
 response 200 OK in 19
 如果发现http://127.0.0.1:8600/admin/cache/gatewayGroups为404，则需要带上[SERVER_NAME]，如http://127.0.0.1:8600/[SERVER_NAME]/admin/cache/gatewayGroups。那那么配置的转发路径需要填写为：/[SERVER_NAME]/admin/cache/gatewayGroups。路由结果：/service1/hello1 转发至：/[SERVER_NAME]/[SERVER_NAME]/admin/cache/gatewayGroups。建议配置后端服务的context-path。
+
+12. 发送请求报 at we.plugin.FixedPluginFilters(FixedPluginFilter.java：73) ~[classes/:?]错误。
+
+答：请确认启动函数为FizzGatewayApplication main()函数，如果是eclipse，建议在代码里面右键启动main函数。
