@@ -52,3 +52,7 @@ response 200 OK in 19
 12. 发送请求报 at we.plugin.FixedPluginFilters(FixedPluginFilter.java：73) ~[classes/:?]错误。
 
 答：请确认启动函数为FizzGatewayApplication main()函数，如果是eclipse，建议在代码里面右键启动main函数。
+
+13. 后台管理界面无法切换菜单
+
+答：请查看前端是否有资源报错，net::ERR_INCOMPLETE_CHUNKED_ENCODING，表明nginx的临时文件收到限制，文件没有加载完全，可在nginx配置中设置如下：server { proxy_max_temp_file_size 0;}
