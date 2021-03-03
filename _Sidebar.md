@@ -7,6 +7,8 @@
     * [步骤总览](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%AD%A5%E9%AA%A4%E6%80%BB%E8%A7%88)
     * [服务编排配置](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%9C%8D%E5%8A%A1%E7%BC%96%E6%8E%92%E9%85%8D%E7%BD%AE)  
 * [插件机制](https://github.com/wehotel/fizz-gateway-community/wiki/%E6%8F%92%E4%BB%B6%E6%9C%BA%E5%88%B6)
+    * [HTTP BasicAuth插件](https://github.com/wehotel/fizz-gateway-community/wiki/plugin_basicAuth)
+    * [JWT插件](https://github.com/wehotel/fizz-gateway-community/wiki/plugin_jwt)
 * [基准测试](https://github.com/wehotel/fizz-gateway-community/wiki/%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95)
 * [管理后台](https://github.com/wehotel/fizz-gateway-community/wiki/%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0%E7%AE%80%E4%BB%8B)
     * [网关分组](https://github.com/wehotel/fizz-gateway-community/wiki/%E7%BD%91%E5%85%B3%E5%88%86%E7%BB%84)
