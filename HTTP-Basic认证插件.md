@@ -11,7 +11,7 @@ HTTP Basic Auth插件用于进行HTTP标准的基础认证
 当一个路由需要做HTTP Basic认证校验时，可在路由详情页面添加BasicAuth插件来校验。在使用前需要在 网关管理->插件管理 里配置访问的用户名和密码，自定义配置格式如下：
 
 
-![](/plugin_jwt.png)
+![](https://raw.githubusercontent.com/wiki/wehotel/fizz-gateway-community/img/plugin_jwt.png)
 
 ```json
 {"users":{"abc":"Abcd1234!","efg":"123456"}}
