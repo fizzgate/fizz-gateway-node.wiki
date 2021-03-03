@@ -24,7 +24,7 @@ JWT校验插件不生成token，token由业务生成，插件只校验token是�
 支持在 网关管理->插件管理 里对插件进行全局默认密钥进行配置，自定义配置格式如下：
 
 
-![](/plugin_jwt.png)
+![](https://raw.githubusercontent.com/wiki/wehotel/fizz-gateway-community/img/plugin_jwt.png)
 
 ```
 {
@@ -52,7 +52,7 @@ YwIDAQAB
 
 ### 路由级别配置
 
-![](/plugin_jwt_route.png)
+![](https://raw.githubusercontent.com/wiki/wehotel/fizz-gateway-community/img/plugin_jwt_route.png)
 
 - 密钥：如果你已经配置了全局的密钥配置可留空，如果没有配置全局的密钥则每个路由的JWT插件都需要配置密钥。当JWT使用的是HS256/HS384/HS512算法时填写生成token的密钥，当JWT使用的是RS256/RS384/RS512/ES256/ES256K/ES384/ES512算法时填写公钥（公钥用于校验token，私钥用于生成token）。
 
