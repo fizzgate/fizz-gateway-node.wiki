@@ -1,7 +1,4 @@
----
-home: false
-title: JWT校验插件
----
+# JWT校验插件
 
 ## 插件说明
 

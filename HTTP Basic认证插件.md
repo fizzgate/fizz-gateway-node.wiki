@@ -1,7 +1,6 @@
----
-home: false
-title: HTTP Basic Auth插件
----
+
+# HTTP Basic Auth插件
+
 
 ## 插件说明
 
