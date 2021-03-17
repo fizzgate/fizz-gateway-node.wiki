@@ -56,3 +56,7 @@ response 200 OK in 19
 13. 后台管理界面无法切换菜单
 
 答：请查看前端是否有资源报错，net::ERR_INCOMPLETE_CHUNKED_ENCODING，表明nginx的临时文件收到限制，文件没有加载完全，可在nginx配置中设置如下：server { proxy_max_temp_file_size 0;}
+
+14. 部署完后录后台报SQL错误: this is incompatible with sql_mode=only_full_group_by
+
+答：请参考 https://www.cnblogs.com/wxw7blog/p/10021563.html 去掉sql_mode的限制即可
